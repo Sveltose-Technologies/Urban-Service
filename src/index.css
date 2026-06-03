@@ -1,0 +1,45 @@
+:root {
+  --navy: #1a2b49;
+  --golden: #c49a6c;
+}
+
+.bg-navy { background-color: var(--navy) !important; }
+.text-navy { color: var(--navy) !important; }
+.text-golden { color: var(--golden) !important; }
+.border-golden { border-color: var(--golden) !important; }
+
+.fw-800 { font-weight: 800; }
+.ls-1 { letter-spacing: 1px; }
+
+/* Custom Navy Button */
+.btn-navy {
+  background-color: var(--navy);
+  color: white;
+  border: none;
+  transition: 0.3s;
+}
+
+.btn-navy:hover {
+  background-color: #121d33;
+  color: white;
+}
+
+/* Custom Golden Button */
+.btn-golden {
+  background-color: var(--golden);
+  color: white;
+  border: none;
+  transition: 0.3s;
+}
+
+.fw-800 { font-weight: 800; }
+.text-golden { color: #c49a6c !important; }
+.btn-golden { background-color: #c49a6c; border: none; color: white; }
+.btn-navy { background-color: #1a2b49; border: none; color: white; }
+.border-golden { border: 2px solid #c49a6c !important; }
+
+/* To make sure search bar looks perfect */
+.form-control:focus {
+  outline: none !important;
+  box-shadow: none !important;
+}
